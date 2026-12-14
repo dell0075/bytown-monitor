@@ -1,0 +1,1 @@
+{"took":130,"timed_out":false,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0},"hits":{"total":{"value":71,"relation":"eq"},"max_score":null,"hits":[]},"aggregations":{"by_status":{"doc_count_error_upper_bound":0,"sum_other_doc_count":0,"buckets":[{"key":200,"doc_count":48},{"key":404,"doc_count":12},{"key":301,"doc_count":7},{"key":500,"doc_count":4}]}}}

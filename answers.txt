@@ -1,0 +1,3 @@
+Q1: As this is a practice scenario we are trying to learn and detect error that will arise. By putting a1 one attempt it sends an alert instantly to which we don't have to wait long. It is bad in production because it will constantly page on-call engineers after just one attempt while multiple attempts could be needed for things to work. This would just give more stress and traffic to not so critical aspects.
+
+Q2: The broken part was the target web server container  which we stopped "bytown-target-11". The show me that a single root-cause outage could trigger an avalanche of redundant alerts for every dependent service. Because most everything funnels through that tunnel, if it collapse multiple sirens may ring out. 
